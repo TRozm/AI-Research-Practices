@@ -1,0 +1,83 @@
+{
+  "time_utc": "2026-12-11T02:20:00.096796+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "config": {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "base_url": "http://127.0.0.1:8080",
+    "context": 8192,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 512,
+    "dev_count": 10,
+    "test_count": 20,
+    "cycles": 15,
+    "repeat_seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "scenario_seed": 20261211,
+    "order_seed": 30303,
+    "bootstrap_seed": 2027,
+    "bootstrap_samples": 10000,
+    "coverage_threshold": 95
+  },
+  "gpu": {
+    "returncode": 0,
+    "stdout": "name, driver_version, memory.total [MiB], memory.used [MiB]\nNVIDIA GeForce RTX 5060, 621.24, 8151 MiB, 2107 MiB",
+    "stderr": ""
+  },
+  "server_version": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "version: 1.1.1-dev (build 13146, commit ade310008)\nbuilt with Clang 22.1.8 for Windows x86_64"
+  },
+  "model_file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "model_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "server_file": "llama-server.exe",
+  "server_sha256": "122d8cb015bf735ab2e6b620209a3f1f154a123b52ba615ecfe4b20fa950c15b",
+  "health": {
+    "status": "ok"
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Так, я готовий до тестування."
+        }
+      }
+    ],
+    "created": 1796955604,
+    "model": ".\\models\\Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "system_fingerprint": "b13146-ade310008",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 13,
+      "prompt_tokens": 58,
+      "total_tokens": 71,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      }
+    },
+    "id": "chatcmpl-WkdN0QQs28WK1AaDyyW15EI6hQ6rMkf6",
+    "timings": {
+      "cache_n": 3,
+      "prompt_n": 55,
+      "prompt_ms": 728.986,
+      "prompt_per_token_ms": 13.254290909090908,
+      "prompt_per_second": 75.44726510522835,
+      "predicted_n": 13,
+      "predicted_ms": 1048.114,
+      "predicted_per_token_ms": 87.34283333333333,
+      "predicted_per_second": 11.449136258078797
+    }
+  },
+  "connectivity_ok": true
+}

@@ -1,0 +1,79 @@
+{
+  "version": "candidate-v1.0",
+  "config": {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "base_url": "http://127.0.0.1:8080",
+    "context": 8192,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 512,
+    "dev_count": 10,
+    "test_count": 20,
+    "cycles": 15,
+    "repeat_seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "scenario_seed": 20261211,
+    "order_seed": 30303,
+    "bootstrap_seed": 2027,
+    "bootstrap_samples": 10000,
+    "coverage_threshold": 95
+  },
+  "bounds": {
+    "profile.age": [
+      0,
+      120
+    ],
+    "profile.mass_kg": [
+      0,
+      300
+    ],
+    "pulse": [
+      0,
+      300
+    ],
+    "respiration": [
+      0,
+      100
+    ],
+    "systolic_bp": [
+      0,
+      300
+    ],
+    "diastolic_bp": [
+      0,
+      300
+    ],
+    "cycle": [
+      0,
+      15
+    ]
+  },
+  "pilot": {
+    "scenario": "DEV-S04-01",
+    "seed": 101,
+    "repeats": 2
+  },
+  "sha256": {
+    "src/final_suite.py": "fd7a0e479da38981ca3d91ab055d8693e1efa74492b44df2030a84098ec9b34e",
+    "src/dev_suite.py": "8c3182986c2d7843b90f1cc1fe3cfd367b1565c909c6a979f4ec31f2f8a1bc5f",
+    "src/patient_pilot.py": "35460b47cd271742058216dd65b3d8e76840171972063111e75ce4f9c683723c",
+    "src/integration_probe.py": "2f62a5dd41b905fb1a33ac025cad4aa6fe15ba4c07abeff5064af3a4cb17aa9f",
+    "src/patient.py": "033984495f1a36ff5d0c88e284e54287283617e12457b03bdb506689fd26084e",
+    "src/metrics.py": "38978adc0181a395ca109bcc7b88fc31605c98839bdfcca95ecff983b866783d",
+    "src/llm.py": "5556a9e16209551b6d796264c1ced337accd2f0fffdcfad1de7cd4e43b5864b6",
+    "config/experiment.json": "b78954f27ddcb9928075b5bab1792a20a2d01d6a2018180097b8af72388f850b",
+    "evaluation/final_rubric.md": "3831c7492b3d4453a5e468196587b2362d7d4b9ea475818b0aa37c1d5ed1a4eb",
+    "data/dev.jsonl": "42c321b8bb1ed1d3f4f89f544f226324a6a9d8a7aacae18da9e96173d0d4448a",
+    "data/test.jsonl": "c00fdbfb638a1848b3dc07faa5ad70299d66531230ef461289e3882ca51a1ebd"
+  },
+  "model_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+  "server_sha256": "122d8cb015bf735ab2e6b620209a3f1f154a123b52ba615ecfe4b20fa950c15b",
+  "environment_sha256": "3b1b4c36be38b58443bee7e6207cdb70c469a2b9c2faad33ab0e7d13ec168608",
+  "system_fingerprint": "b13146-ade310008"
+}

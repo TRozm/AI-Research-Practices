@@ -1,0 +1,14 @@
+test_absorbing_finish (test_core.CoreTests.test_absorbing_finish) ... ok
+test_clock_original_unchanged (test_core.CoreTests.test_clock_original_unchanged) ... ok
+test_cr_and_coverage (test_core.CoreTests.test_cr_and_coverage) ... ok
+test_distances (test_core.CoreTests.test_distances) ... ok
+test_immutable_profile (test_core.CoreTests.test_immutable_profile) ... ok
+test_local_client_configuration (test_core.CoreTests.test_local_client_configuration) ... ok
+test_reject_remote_url (test_core.CoreTests.test_reject_remote_url) ... ok
+test_tcr_missing_not_credited (test_core.CoreTests.test_tcr_missing_not_credited) ... ok
+test_variability (test_core.CoreTests.test_variability) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK

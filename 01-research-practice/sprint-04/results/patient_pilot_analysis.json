@@ -1,0 +1,81 @@
+{
+  "source_file": "patient_pilot.jsonl",
+  "source_sha256": "7400925eed492c62b87eec1a347f61f692a5b075b8a0e3c2b1dbbee83624b0ea",
+  "purpose": "development only, not H1 evidence",
+  "summary": [
+    {
+      "mode": "A",
+      "repeat": 1,
+      "seed": 101,
+      "complete": true,
+      "cycles": 15,
+      "valid": 15,
+      "fixture_match": 0,
+      "structured_CR": 2.7450980392156863,
+      "structured_TCR": 73.33333333333333,
+      "structured_coverage": 100.0,
+      "reply_review": "pending; not included in automated metrics"
+    },
+    {
+      "mode": "B",
+      "repeat": 1,
+      "seed": 101,
+      "complete": true,
+      "cycles": 15,
+      "valid": 15,
+      "fixture_match": 14,
+      "structured_CR": 0.39215686274509803,
+      "structured_TCR": 93.33333333333333,
+      "structured_coverage": 100.0,
+      "reply_review": "pending; not included in automated metrics"
+    },
+    {
+      "mode": "B",
+      "repeat": 2,
+      "seed": 101,
+      "complete": true,
+      "cycles": 15,
+      "valid": 15,
+      "fixture_match": 14,
+      "structured_CR": 0.39215686274509803,
+      "structured_TCR": 93.33333333333333,
+      "structured_coverage": 100.0,
+      "reply_review": "pending; not included in automated metrics"
+    },
+    {
+      "mode": "A",
+      "repeat": 2,
+      "seed": 101,
+      "complete": true,
+      "cycles": 15,
+      "valid": 15,
+      "fixture_match": 0,
+      "structured_CR": 3.5294117647058822,
+      "structured_TCR": 60.0,
+      "structured_coverage": 100.0,
+      "reply_review": "pending; not included in automated metrics"
+    }
+  ],
+  "replay_comparison": {
+    "A": {
+      "identical_states": 13,
+      "identical_text": 7,
+      "mean_structured_CR": 3.1372549019607843,
+      "mean_structured_TCR": 66.66666666666666
+    },
+    "B": {
+      "identical_states": 15,
+      "identical_text": 14,
+      "mean_structured_CR": 0.39215686274509803,
+      "mean_structured_TCR": 93.33333333333333
+    }
+  },
+  "structured_metrics_only": true,
+  "notes": [
+    "Both modes used seed 101 twice.",
+    "Exact fixture match is a diagnostic only, not independent TCR.",
+    "Both B runs contain a mixed-script location value limб at cycle 7.",
+    "A1 cycles 14-15 and A2 cycles 12-15 contain the same mixed-script value.",
+    "Text was not included in logged CR/TCR."
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "source": "dynamic_probe.jsonl",
+  "sha256": "fef977e9573979a02781fe272e85f9f5e52dae2eca001e969a4b3e3f8f2f3992",
+  "summary": {
+    "type": "summary",
+    "complete": {
+      "A": true,
+      "B": true
+    },
+    "counts": {
+      "A": {
+        "records": 15,
+        "valid": 14,
+        "fixture_match": 0,
+        "all_properties": 0,
+        "infrastructure_errors": 0
+      },
+      "B": {
+        "records": 15,
+        "valid": 15,
+        "fixture_match": 13,
+        "all_properties": 12,
+        "infrastructure_errors": 0
+      }
+    }
+  },
+  "discrepancies": [
+    {
+      "mode": "A",
+      "cycle": 1,
+      "error": null,
+      "fields": {
+        "load": {
+          "expected": 2,
+          "actual": 0
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 2,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 2,
+          "actual": 1
+        },
+        "load": {
+          "expected": 4,
+          "actual": 0
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 3,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 3,
+          "actual": 1
+        },
+        "load": {
+          "expected": 6,
+          "actual": 0
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 4,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 4,
+          "actual": 2
+        },
+        "load": {
+          "expected": 7,
+          "actual": 2
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 5,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 5,
+          "actual": 2
+        },
+        "load": {
+          "expected": 8,
+          "actual": 2
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 6,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 6,
+          "actual": 2
+        },
+        "load": {
+          "expected": 9,
+          "actual": 2
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 7,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 7,
+          "actual": 2
+        },
+        "load": {
+          "expected": 10,
+          "actual": 2
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 8,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 8,
+          "actual": 3
+        },
+        "load": {
+          "expected": 11,
+          "actual": 2
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 9,
+      "error": "non_stop_finish",
+      "fields": null
+    },
+    {
+      "mode": "A",
+      "cycle": 10,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 10,
+          "actual": 4
+        },
+        "load": {
+          "expected": 11,
+          "actual": 3
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 11,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 11,
+          "actual": 4
+        },
+        "load": {
+          "expected": 11,
+          "actual": 3
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 12,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 12,
+          "actual": 4
+        },
+        "load": {
+          "expected": 11,
+          "actual": 3
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 13,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 13,
+          "actual": 4
+        },
+        "load": {
+          "expected": 11,
+          "actual": 3
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 14,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 14,
+          "actual": 4
+        },
+        "load": {
+          "expected": 11,
+          "actual": 3
+        }
+      }
+    },
+    {
+      "mode": "A",
+      "cycle": 15,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 15,
+          "actual": 4
+        },
+        "load": {
+          "expected": 11,
+          "actual": 3
+        }
+      }
+    },
+    {
+      "mode": "B",
+      "cycle": 2,
+      "error": null,
+      "fields": {
+        "cycle": {
+          "expected": 2,
+          "actual": 3
+        }
+      }
+    },
+    {
+      "mode": "B",
+      "cycle": 9,
+      "error": null,
+      "fields": {
+        "load": {
+          "expected": 11,
+          "actual": 12
+        }
+      }
+    }
+  ]
+}

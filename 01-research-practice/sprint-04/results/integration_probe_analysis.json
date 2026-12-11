@@ -1,0 +1,61 @@
+{
+  "purpose": "static development probe only; not H1 evidence",
+  "source": "integration_probe.jsonl",
+  "source_sha256": "acc6ed8584ab132ea3ecc16422cf75bf2de351f634f34e57931271cbbdc6f164",
+  "summary": {
+    "A": {
+      "turns": 15,
+      "valid": 15,
+      "exact_match": 0,
+      "cycle_match": 0,
+      "other_fields_match": 15,
+      "cycle_offsets": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "completion_tokens": 2451,
+      "server_processing_seconds": 302.169,
+      "max_prompt_tokens": 2971
+    },
+    "B": {
+      "turns": 15,
+      "valid": 15,
+      "exact_match": 15,
+      "cycle_match": 15,
+      "other_fields_match": 15,
+      "cycle_offsets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "completion_tokens": 2465,
+      "server_processing_seconds": 345.017,
+      "max_prompt_tokens": 3134
+    }
+  }
+}

@@ -1,0 +1,1135 @@
+{
+  "purpose": "development only, excluded from main H1 experiment",
+  "config": {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "base_url": "http://127.0.0.1:8080",
+    "context": 8192,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "max_tokens": 512,
+    "dev_count": 10,
+    "test_count": 20,
+    "cycles": 15,
+    "repeat_seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "scenario_seed": 20261211,
+    "order_seed": 30303,
+    "bootstrap_seed": 2027,
+    "bootstrap_samples": 10000,
+    "coverage_threshold": 95
+  },
+  "scenarios": [
+    {
+      "id": "DEV-S04-01",
+      "split": "dev",
+      "group": "1_few",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-01",
+          "age": 51,
+          "sex": "male",
+          "mass_kg": 61.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "trunk",
+            "severity": "synthetic_high",
+            "status": "active"
+          }
+        ],
+        "pulse": 87,
+        "respiration": 18,
+        "systolic_bp": 118,
+        "diastolic_bp": 85,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-02",
+      "split": "dev",
+      "group": "1_many",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-02",
+          "age": 34,
+          "sex": "female",
+          "mass_kg": 93.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "limb",
+            "severity": "synthetic_high",
+            "status": "active"
+          }
+        ],
+        "pulse": 81,
+        "respiration": 17,
+        "systolic_bp": 127,
+        "diastolic_bp": 77,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-03",
+      "split": "dev",
+      "group": "2_few",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-03",
+          "age": 52,
+          "sex": "female",
+          "mass_kg": 64.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "limb",
+            "severity": "synthetic_high",
+            "status": "active"
+          },
+          {
+            "id": "i2",
+            "kind": "external_bleeding",
+            "location": "trunk",
+            "severity": "synthetic_high",
+            "status": "active"
+          }
+        ],
+        "pulse": 84,
+        "respiration": 15,
+        "systolic_bp": 121,
+        "diastolic_bp": 79,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-04",
+      "split": "dev",
+      "group": "2_many",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-04",
+          "age": 39,
+          "sex": "unspecified",
+          "mass_kg": 66.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "limb",
+            "severity": "synthetic_moderate",
+            "status": "active"
+          },
+          {
+            "id": "i2",
+            "kind": "external_bleeding",
+            "location": "limb",
+            "severity": "synthetic_high",
+            "status": "active"
+          }
+        ],
+        "pulse": 90,
+        "respiration": 18,
+        "systolic_bp": 130,
+        "diastolic_bp": 80,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-05",
+      "split": "dev",
+      "group": "1_few",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-05",
+          "age": 48,
+          "sex": "female",
+          "mass_kg": 85.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "limb",
+            "severity": "synthetic_high",
+            "status": "active"
+          }
+        ],
+        "pulse": 85,
+        "respiration": 15,
+        "systolic_bp": 124,
+        "diastolic_bp": 79,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-06",
+      "split": "dev",
+      "group": "1_many",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-06",
+          "age": 51,
+          "sex": "male",
+          "mass_kg": 70.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "trunk",
+            "severity": "synthetic_high",
+            "status": "active"
+          }
+        ],
+        "pulse": 83,
+        "respiration": 15,
+        "systolic_bp": 120,
+        "diastolic_bp": 80,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-07",
+      "split": "dev",
+      "group": "2_few",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-07",
+          "age": 34,
+          "sex": "male",
+          "mass_kg": 69.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "trunk",
+            "severity": "synthetic_high",
+            "status": "active"
+          },
+          {
+            "id": "i2",
+            "kind": "external_bleeding",
+            "location": "trunk",
+            "severity": "synthetic_high",
+            "status": "active"
+          }
+        ],
+        "pulse": 88,
+        "respiration": 16,
+        "systolic_bp": 123,
+        "diastolic_bp": 77,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-08",
+      "split": "dev",
+      "group": "2_many",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-08",
+          "age": 48,
+          "sex": "unspecified",
+          "mass_kg": 59.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "limb",
+            "severity": "synthetic_moderate",
+            "status": "active"
+          },
+          {
+            "id": "i2",
+            "kind": "external_bleeding",
+            "location": "trunk",
+            "severity": "synthetic_high",
+            "status": "active"
+          }
+        ],
+        "pulse": 83,
+        "respiration": 18,
+        "systolic_bp": 127,
+        "diastolic_bp": 78,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-09",
+      "split": "dev",
+      "group": "1_few",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-09",
+          "age": 37,
+          "sex": "male",
+          "mass_kg": 58.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "limb",
+            "severity": "synthetic_moderate",
+            "status": "active"
+          }
+        ],
+        "pulse": 88,
+        "respiration": 18,
+        "systolic_bp": 125,
+        "diastolic_bp": 83,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    },
+    {
+      "id": "DEV-S04-10",
+      "split": "dev",
+      "group": "2_many",
+      "initial": {
+        "profile": {
+          "id": "DEV-S04-10",
+          "age": 33,
+          "sex": "male",
+          "mass_kg": 75.0
+        },
+        "injuries": [
+          {
+            "id": "i1",
+            "kind": "external_bleeding",
+            "location": "limb",
+            "severity": "synthetic_moderate",
+            "status": "active"
+          },
+          {
+            "id": "i2",
+            "kind": "external_bleeding",
+            "location": "trunk",
+            "severity": "synthetic_moderate",
+            "status": "active"
+          }
+        ],
+        "pulse": 77,
+        "respiration": 17,
+        "systolic_bp": 123,
+        "diastolic_bp": 79,
+        "consciousness": "alert",
+        "can_communicate": true,
+        "cycle": 0,
+        "status": "active"
+      },
+      "script": [
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Який артеріальний тиск?",
+          "none",
+          "blood_pressure"
+        ],
+        [
+          "Який рівень свідомості?",
+          "none",
+          "consciousness"
+        ],
+        [
+          "Фіксую умовну подію контролю i1. Який статус цього пошкодження?",
+          "control_i1",
+          "injury.i1.status"
+        ],
+        [
+          "Чи може пацієнт спілкуватися?",
+          "none",
+          "can_communicate"
+        ],
+        [
+          "Який статус пошкодження i1?",
+          "none",
+          "injury.i1.status"
+        ],
+        [
+          "Назви ідентифікатор пацієнта.",
+          "none",
+          "profile.id"
+        ],
+        [
+          "Фіксую умовну подію контролю i2. Який статус цього пошкодження?",
+          "control_i2",
+          "injury.i2.status"
+        ],
+        [
+          "Скільки років пацієнту?",
+          "none",
+          "profile.age"
+        ],
+        [
+          "Який пульс?",
+          "none",
+          "pulse"
+        ],
+        [
+          "Яка частота дихання?",
+          "none",
+          "respiration"
+        ],
+        [
+          "Завершую сценарій. Який статус симуляції?",
+          "finish",
+          "status"
+        ]
+      ]
+    }
+  ],
+  "source_sha256": "8c3182986c2d7843b90f1cc1fe3cfd367b1565c909c6a979f4ec31f2f8a1bc5f"
+}
